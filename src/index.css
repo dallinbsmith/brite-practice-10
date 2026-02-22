@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+/* Page layout */
+.guide-page {
+  @apply max-w-2xl mx-auto py-12 px-6 bg-slate-50 min-h-screen;
+}
+
+.guide-header {
+  @apply mb-10 pb-6 border-b border-slate-200;
+}
+
+.guide-header h1 {
+  @apply text-3xl font-bold text-slate-900 tracking-tight;
+}
+
+.guide-content {
+  @apply flex flex-col gap-4;
+}
+
+/* Block wrapper (optional, for card-style blocks) */
+.guide-block {
+  @apply p-4 rounded-lg bg-white shadow-sm border border-slate-100;
+}
+
+/* Headings */
+.heading-block {
+  @apply font-bold text-slate-900 tracking-tight;
+}
+
+.heading-1 {
+  @apply text-3xl mt-8 mb-4;
+}
+
+.heading-2 {
+  @apply text-2xl mt-6 mb-3;
+}
+
+.heading-3 {
+  @apply text-xl mt-4 mb-2;
+}
+
+/* Text */
+.text {
+  @apply text-slate-700 leading-relaxed;
+}
+
+.text-normal {
+  @apply text-base;
+}
+
+.text-emphasis {
+  @apply font-medium text-slate-900 text-lg;
+}
+
+.text-muted {
+  @apply text-slate-500 text-sm;
+}
+
+/* Image */
+.image {
+  @apply rounded-lg border border-slate-200 max-w-full h-auto block;
+}
+
+.image-container {
+  @apply flex flex-col gap-2;
+}
+
+.image-caption {
+  @apply text-sm text-slate-500 italic;
+}
+
+/* Video */
+.video {
+  @apply absolute inset-0 w-full h-full;
+}
+
+.video-wrapper {
+  @apply relative w-full aspect-video rounded-lg overflow-hidden border border-slate-200;
+}
+
+/* Buttons */
+.button {
+  @apply inline-flex items-center justify-center px-4 py-2 rounded-lg font-medium transition-colors cursor-pointer no-underline;
+}
+
+.button.primary {
+  @apply bg-blue-600 text-white hover:bg-blue-700;
+}
+
+.button.secondary {
+  @apply bg-slate-200 text-slate-800 hover:bg-slate-300;
+}
+
+/* Callouts */
+.callout {
+  @apply p-4 rounded-lg border-l-4;
+}
+
+.callout.info {
+  @apply bg-sky-50 border-sky-500 text-sky-900;
+}
+
+.callout.warning {
+  @apply bg-amber-50 border-amber-500 text-amber-900;
+}
+
+.callout.success {
+  @apply bg-emerald-50 border-emerald-500 text-emerald-900;
+}
+
+.callout h3 {
+  @apply font-semibold mb-2 text-base;
+}
+
+/* Lists */
+.list {
+  @apply space-y-1 pl-6;
+}
+
+.list.bullet {
+  @apply list-disc;
+}
+
+.list.numbered {
+  @apply list-decimal;
+}
+
+.list li {
+  @apply text-slate-700;
+}
+
+/* Divider */
+.divider {
+  @apply border-0 border-t border-slate-200 my-6;
+}

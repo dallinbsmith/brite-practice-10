@@ -83,4 +83,3 @@ type Block = HeadingBlock | TextBlock | ImageBlock | VideoBlock | ButtonBlock | 
 
 ## Time Estimate
 ~45 minutes
-# brite-practice-10
